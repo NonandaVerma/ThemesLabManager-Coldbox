@@ -1,0 +1,38 @@
+{
+    "author":"Brad Wood",
+    "dependencies":{
+        "cbproxies":"^1.7.0+8"
+    },
+    "description":"WebSocket Listener library to be used with CommandBox Websocket and BoxLang WebSocket server.",
+    "documentation":"https://forgebox.io/view/socketbox",
+    "homepage":"https://forgebox.io/view/socketbox",
+    "ignore":[
+        "**/.*",
+        "/test/",
+        "/tests/"
+    ],
+    "installPaths":{
+        "cbproxies":"models/cluster/cbproxies/"
+    },
+    "license":[
+        {
+            "type":"Apache 2.0",
+            "URL":"https://github.com/coldbox-modules/SocketBox/blob/master/LICENSE"
+        }
+    ],
+    "location":"ForgeboxStorage",
+    "name":"SocketBox",
+    "projectURL":"https://forgebox.io/view/socketbox",
+    "repository":{
+        "type":"Git",
+        "URL":"https://github.com/coldbox-modules/SocketBox"
+    },
+    "scripts":{
+        "onRelease":"publish",
+        "postPublish":"!git push --follow-tags"
+    },
+    "shortDescription":"WebSocket Listener library",
+    "slug":"socketbox",
+    "type":"modules",
+    "version":"2.0.6"
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/media.css" rel="stylesheet" />
+    <!-- Boostrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+        crossorigin="anonymous"></script>
+
+    <!-- Goggle fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar navbar-expand-lg navbar-light  " style="background-color: black;">
+        <div class="container ">
+            <!-- Logo & Brand -->
+            <a class="navbar-brand text-light fs-4 d-flex align-items-center " href="#">
+                <img src="images/logo-icon.svg" alt="logo" width="40" class="me-2" />
+                HALLOWEEN SHOP
+            </a>
+            <!-- Toggler Button for Small Screens -->
+            <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+                <i class="fa-solid fa-bars "></i>
+            </button>
+            <!-- Collapsible Nav Links   jQuery:hover() & css-->
+            <div class="collapse navbar-collapse  mx-5 " id="navbarContent">
+                <ul class="navbar-nav ms-2 my-2 mb-lg-0 gap-2 fs-5 text-light " id="navBar">
+                    <li class="nav-item ">
+                        <a class="nav-link active  Textorange " href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#shop">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#banner2">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#footer">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#halloCandy">Candies</a>
+                    </li>
+                  
+                </ul>
+            </div>
+
+            <div class="collapse navbar-collapse  mx-5" id="navbarContent">
+                <ul class="navbar-nav ms-2 my-2 mb-lg-0 gap-2 fs-5 text-light " id="navBar">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#"><i class="fa-solid fa-user"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    </li>
+                      <li class="nav-item">
+                        <a class="nav-link text-light" href="#"><i class="fa-solid fa-comment"></i></a>
+                    </li>
+
+
+                    
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="container-fluid">
+        <div
+            class="container banner mt-5 text-light d-flex justify-content-lg-between justify-content-md-center justify-content-sm justify-content-xs-center  align-items-center">
+            <div class="row">
+                <aside class="col-lg-8 col-md-12 col-xs-12 col-sm-12 text-xl-left  text-xs-center ">
+                    <h3 class="fs-5 px-lg-5 px-md-3 px-sm-2 py-2 font">New Collection</h3>
+                    <h1 class=" px-lg-5 px-md-3 px-sm-2 py-2 bannerHeading">Halloween Decorations</h1>
+                    <p class=" px-lg-5 px-md-3 px-sm-2 py-2 font bannerPara">Whether you prefer the charm of classic
+                        Halloween decor or the thrill of
+                        modern and innovative designs, these decorations invite you to join in the celebration of all
+                        things eerie, enigmatic, and enchanting.</p>
+                    <button class="backOrange btn text-light mx-lg-5 mx-md-3 mx-sm-2 px-3 py-2 rounded-3 font">Shop
+                        Now</button>
+                </aside>
+                <aside class="col">
+                    <!-- design purpose -->
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Candies Section -->
+    <section class="container">
+        <div class="container-xxl  my-5">
+            <h3 class="font Textorange fontSize text-uppercase fw-bold text-center py-3">Most delicious</h3>
+            <h2 class="fs-1 text-light text-center">Candies & Cookies</h2>
+            <!-- <div class="px-5 py-1 bg-light headingUnderline"></div> -->
+            <div class="row my-5 d-flex justify-content-evenly ">
+
+                <!-- Card 1 -->
+                <div class="card  my-2 mycard col-lg-4 col-md-6 " style=" background-color:black">
+                    <img src="images/c1.jpg" class="card-img-top" alt="image">
+                    <div class="card-body  text-light">
+                        <h5 class="card-title">Boo-tiful Buttercookies</h5>
+                        <p class="card-text font Textorange fontSize"><span
+                                class="font text-decoration-line-through opacity-75">$29.00 &nbsp;&nbsp;</span> $21.00.
+                        </p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card  my-2 mycard col-lg-4 col-md-6" style=" background-color:black ">
+                    <img src="images/c2.jpg" class="card-img-top" alt="image">
+                    <div class="card-body   text-light">
+                        <h5 class="card-title">Ghostly Gingersnaps</h5>
+                        <p class="card-text font Textorange fontSize">
+                            <span class="font  text-decoration-line-through opacity-75">$29.00 &nbsp;&nbsp;</span>
+                            $21.00.
+                        </p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style=" background-color:black">
+                    <img src="images/c3.jpg" class="card-img-top" alt="image">
+                    <div class="card-body   text-light">
+                        <h5 class="card-title">Zombie Zest Cookies</h5>
+                        <p class="card-text font Textorange fontSize "> $21.00.</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Halloween candy packs -->
+    <section class="container candyPacksBanner my-5 py-5">
+        <div class="container-fluid candyPacksBanner text-light py-5 ">
+            <h3 class="py-1 font Textorange text-uppercase fs-5 text-center">Sweets</h3>
+            <h4 class="py-2 fs-1 text-center ">Halloween Candy packs</h4>
+            <div class="row py-5 text-left ">
+                <aside class="col-lg-5 text-left d-flex flex-column justify-content-center">
+                    <h5 class="fs-1 py-3 px-3">a sprinkle of magic to every trick-or-treat adventure</h5>
+                    <p class="text-secondary font px-3 py-2 font-size">From the classic to the creatively creepy,
+                        Halloween candies remind us that the true essence of this holiday lies in the delightful
+                        experience of indulging in sweet surprises with friends and family.</p>
+                    <button class="backOrange btn text-light px-3 py-2 rounded-3 font mx-3">Shop Now</button>
+                </aside>
+                <aside class="col-lg-6 col-md-8 col-sm-10 col-xs-10  mx-2 my-5">
+                    <img src="images/candyPacks.jpg" alt="image" class="candyPacks overflow-hidden img-fluid" />
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorations Section -->
+    <section class="container my-5 py-5">
+        <div class="container-xxl  my-5 ">
+            <h3 class="font Textorange fontSize text-uppercase fw-bold text-center py-3 "> Scarry</h3>
+            <h2 class="fs-1 text-light text-center">Decorations</h2>
+            <div class="row my-5 d-flex justify-content-between ">
+
+                <!-- Card 1 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style=" background-color:black">
+                    <img src="images/e1.jpg" class="card-img-top" alt="image">
+                    <div class="card-body  text-light">
+                        <h5 class="card-title">Candle Support</h5>
+                        <p class="card-text font Textorange fontSize"> $65.00.</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card  my-2 mycard col-lg-4 col-md-6" style=" background-color:black">
+                    <img src="images/e2.jpg" class="card-img-top" alt="image">
+                    <div class="card-body  text-light">
+                        <h5 class="card-title">Ceramic Pumpkin</h5>
+                        <p class="card-text font Textorange fontSize"><span class="font ">$99.00 </span> $59.00.</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style=" background-color:black">
+                    <img src="images/e3.jpg" class="card-img-top" alt="image">
+                    <div class="card-body  text-light">
+                        <h5 class="card-title">Paper Pumpkin</h5>
+                        <p class="card-text font Textorange fontSize"> $17.00.</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Banner 2-->
+    <section class="container-fluid">
+        <div class="container-xxl  banner mt-5 text-light d-flex justify-content-lg-between justify-content-md-center justify-content-sm justify-content-xs-center  align-items-center"
+            id="banner2">
+            <div class="row">
+                <aside class="col-lg-8 col-md-12 col-xs-12 col-sm-12 text-xl-left text-xs-center ">
+                    <h3 class="fs-5 px-lg-5 px-md-3 px-sm-2 py-2 font">New Collection</h3>
+                    <h2 class="px-lg-5 px-md-3 px-sm-2 py-2 bannerHeading">Ceramic Halloween Decorations</h2>
+                    <p class=" px-lg-5 px-md-3 px-sm-2 py-2 font bannerPara ">From intricately designed ceramic pumpkins
+                        with whimsical smiles to
+                        hauntingly beautiful ceramic witch figurines, these decorations serve as captivating focal
+                        points in any Halloween display.</p>
+                    <button class="backOrange btn text-light mx-lg-5 mx-md-3 mx-sm-2 px-3 py-2 rounded-3 font">Shop
+                        Now</button>
+                </aside>
+                <aside class="col">
+                    <!-- design purpose -->
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Costumes Section -->
+    <section class="container py-5">
+        <div class="container-xxl  my-5">
+            <h3 class="font Textorange fontSize text-uppercase fw-bold text-center py-3">Unforgettable</h3>
+            <h2 class="fs-1 text-light text-center">Costumes</h2>
+            <div class="row my-5 d-flex justify-content-between ">
+
+                <!-- Card 1 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style="background-color:black">
+                    <img src="images/d1.jpg" class="card-img-top" alt="dress">
+                    <div class="card-body   text-light">
+                        <h5 class="card-title">Halloween Dress</h5>
+                        <p class="card-text font Textorange fontSize"><span
+                                class="font text-decoration-line-through">$195.00</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style="background-color:black">
+                    <img src="images/d2.jpg" class="card-img-top" alt="dress">
+                    <div class="card-body  text-light">
+                        <h5 class="card-title">Women Costume</h5>
+                        <p class="card-text font Textorange fontSize"><span class="font ">$135.00 </span> $21.00.</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card my-2 mycard col-lg-4 col-md-6" style="background-color:black">
+                    <img src="images/d3.jpg" class="card-img-top" alt="dress">
+                    <div class="card-body text-light">
+                        <h5 class="card-title">Women Suite</h5>
+                        <p class="card-text font Textorange fontSize"><span
+                                class="font text-decoration-line-through">$200.00</p>
+                        <a href="#" class="btn backOrange text-light fontSize font fw-light text-uppercase ">Add To
+                            Cart</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="container">
+        <div
+            class="container-fluid testimonialBackground my-5 py-5 flex flex-column justify-content-center align-items-center text-center text-light ">
+            <h5 class="font Textorange fontSize text-uppercase fw-bold text-center py-3">testimonials</h5>
+            <div class="fs-3 mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="py-lg-5 py-md-2 py-sm-1 px-lg-5 px-md-2 fs-1 fs-sm-5 fs-md-4 fs-lg-3 fs-xl-2">
+                "Every item I purchased, from a wickedly realistic witch's hat to eerie decorations,
+                exceeded my expectations. My Halloween celebrations have reached a whole new level of spooky fun.
+                I'm already looking forward to next year's shopping spree!"
+            </p>
+
+            <div>
+                <img src="images/avatar.jpg" alt="avatar" class="img-fluid rounded-circle avatar" />
+                <p class="font py-3">Jane Warren </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="container py-5">
+        <div class="container-fluid text-light ">
+            <div class="row border-top border-bottom py-5 border-secondary">
+
+                <aside class="col-lg-4 col-md-6  my-3">
+                    <ul style="padding-left:0px; margin-bottom:0px;">
+                        <li class="fs-2 py-2"><i class="fa-solid fa-truck"></i></li>
+                        <li class="py-1 fs-3">Free Shipping</li>
+                        <li class="font py-1 fontSize">Enjoy the treat of free shipping on all your Halloween must-haves
+                        </li>
+                    </ul>
+
+                </aside>
+
+                <aside class="col-lg-4 col-md-6 my-3">
+                    <ul style="padding-left:0px; margin-bottom:0px;">
+                        <li class="fs-2 py-2"><i class="fa-solid fa-lock"></i> </li>
+                        <li class="py-1 fs-3">Secure Payments</li>
+                        <li class="font py-1 fontSize">Shop with confidence knowing that your payments are securely
+                            processed for a worry-free Halloween experience</li>
+                    </ul>
+
+                </aside>
+
+                <aside class="col-lg-4 col-md-6 my-3">
+                    <ul style="padding-left:0px; margin-bottom:0px;">
+                        <li class="fs-2 py-2"><i class="fa-solid fa-map-pin"></i></li>
+                        <li class="py-1 fs-3">Order Tracking</li>
+                        <li class="font py-1 fontSize">Stay in the know with real-time order tracking to ensure your
+                            Halloween treasures arrive right on time</li>
+                    </ul>
+
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section class="container border-bottom" style="cursor: pointer;">
+        <div class="container-fluid my-3">
+            <footer class="row d-flex justify-content-between align-items-center text-light gap-2">
+
+                <aside class="col-lg-3 col-md-3  d-flex justify-evenly align-items-center my-2">
+                    <img src="images/logo-icon.svg" alt="logo" />
+                    <h6 class="text-uppercase fs-3 px-2" style="margin-bottom:0px;">Halloween</h6>
+                </aside>
+
+                <aside class="col-lg-5 col-md-6 col-sm-12 col-xs-5  footerMenu  my-2">
+                    <ul class="d-sm-flex  fs-4 gap-4 " style="padding-left:0px; margin-bottom:0px;">
+                        <li class="Textorange ">Home</li>
+                        <li class="">Shop</li>
+                        <li class="">About</li>
+                        <li class="">Contact</li>
+                    </ul>
+                </aside>
+
+                <aside class="col-lg-2 col-md-3 col-sm-12 col-xs-5  footerMenu my-2">
+                    <ul class="d-flex gap-3  fs-5" style="padding-left:0px; margin-bottom:0px;">
+                        <li><i class="fa-brands fa-facebook"></i></li>
+                        <li><i class="fa-brands fa-instagram"></i></li>
+                        <li><i class="fa-brands fa-twitter"></i></li>
+                        <li><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                </aside>
+            </footer>
+
+        </div>
+    </section>
+
+    <!-- Copyright -->
+    <section class="container  py-4">
+        <div class="container-fluid text-center text-secondary font">Copyright © 2025 Halloween Shop | Powered by
+            Halloween Shop</div>
+    </section>
+
+</body>
+
+</html>

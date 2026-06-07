@@ -1,0 +1,370 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif !important;
+}
+nav{
+   background-color:#4B3FA0 !important ;
+}
+ul li{
+    cursor:pointer !important;
+    list-style: none !important;
+}
+a{  padding : 0px !important;
+    margin :0px !important ;
+    text-decoration : none !important;
+}
+ul, li{
+    margin :0px !important ;
+    padding : 0px !important;
+} 
+ol, ul {
+    padding-left: 0rem !important;
+}
+i{
+    cursor: pointer !important;
+}
+/* Menu bar -----------------------------*/
+.menu{
+    cursor:pointer
+}
+.menu:hover{
+    cursor:pointer !important; 
+    background-color:#fff !important;
+    color:#4B3FA0 !important;
+    border-radius:5px !important;
+}
+/* Top Bar------------------------- */
+.topBar{
+    background-color: #e1e4f0 !important; 
+    color : #4B3FA0 !important
+
+}
+
+/* Label error------------------------------- */
+label.error {
+    color: red !important;
+    font-size: 0.9rem !important;
+    margin-top: 4px !important;
+    display: block !important;
+    font-weight:bold !important;
+}
+
+/* dashboard cards---------------*/
+.dashBoardCards {
+    background-color: #e7eaf8;
+    color: #4B3FA0 !important;
+    cursor:pointer !important ;
+}
+
+
+/* Notification bell----------------------- */
+ .notifBg{
+    background-color:#f1f3fd !important;
+}
+.notifCount {
+    position: absolute !important;
+    top: -6px !important;        
+    right: -8px !important;      
+    background-color: #ffc107 !important; 
+    color: #000 !important;
+    font-size: 12px !important;
+    font-weight: bold !important;
+    padding: 3px 6px !important;
+    border-radius: 50% !important;
+    line-height: 1 !important;
+    min-width: 20px !important;
+    text-align: center !important;
+    display: inline-block !important;
+    z-index: 10 !important;
+}
+
+#notificationBell {
+    position: relative !important;
+    font-size: 30px !important; 
+}
+@media (max-width: 768px) {
+    .notifCount {
+        top: -4px !important;
+        right: -6px !important;
+        font-size: 10px !important;
+        min-width: 16px !important;
+        padding: 1px 5px !important;
+    }
+}
+.locked-status {
+  cursor: not-allowed;
+}
+
+/* themes table------------------------------------*/
+#themesTable th, #themesTable td 
+{ min-width: 250px !important; }
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+#themesTable {
+    font-size: 14px !important;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+#themesTable thead th {
+    font-size: 16px !important;
+    color: #fff;
+    background-color: #4B3FA0;
+    text-align: left;
+    vertical-align: middle;
+    font-weight: 600;
+    padding: 15px;
+    border:none ;
+    outline:none ;
+}
+
+#themesTable tbody td {
+    vertical-align: middle !important;
+    text-align: left !important;
+    padding: 20px !important;
+    background-color:#fff !important;
+}
+
+table.dataTable tbody tr.child td .dtr-details li {
+    display: flex;
+    gap: 20px;                
+    padding: 10px 0 !important;
+    margin: 3px 0 !important; 
+    border-bottom: 1px solid #efefef; 
+    align-items: flex-start;
+}
+.status-active {
+    color: #fff;
+    background-color:#308110 !important;
+    padding:5px !important;
+    border-radius:3px ;
+    font-weight: 600;
+}
+.status-inactive {
+    color: #fff;
+    background-color:#d81710 !important;
+    padding:5px !important;
+    border-radius:3px ;
+    font-weight: 600;
+}
+
+/* Lab Status blinker */
+.lab-status {
+    position: relative;
+    padding-left: 18px;  
+    font-weight: 500;
+    color: #212529;         
+    font-size: 14px;
+}
+
+.lab-status::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    animation: blink 1.2s infinite;
+}
+
+/* Colors for different statuses */
+.lab-approved::before {
+    background-color: #379c18;  
+}
+.lab-rejected::before {
+    background-color: #d60f23;  
+}
+.lab-review::before,
+.lab-unassigned::before {
+    background-color: #ffc107;  
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.2; }
+}
+
+.newIcon{
+    color:#4B3FA0 ;
+}
+
+/* Make table scrollable on small screens */
+table.dataTable.dtr-inline.collapsed > tbody > tr > td.dtr-control:before,
+table.dataTable.dtr-inline.collapsed > tbody > tr > th.dtr-control:before {
+    font-family: "Font Awesome 7 Free";
+    font-weight: 900;
+    margin-right: 0.75em  !important; 
+    vertical-align: middle !important;
+    transition: transform 0.2s ease-in-out !important; 
+    content: "\f0d7" !important;
+    color:  #212529 ;
+    border: 0 !important; 
+    font-size:15px !important ;
+}
+
+.dataTables_wrapper .dataTables_length {
+    color: #212529 !important;
+    margin-bottom: 30px !important;
+    margin-top: 20px !important;
+}
+
+.dataTables_length {
+    font-size: 14px !important;
+}
+
+.dataTables_length select {
+    padding: 10px !important;
+    width: 300px !important;
+    margin: 0px 5px !important;
+}
+
+.dataTables_length select option {
+    color: #212529 !important;
+    font-size: 14px !important;
+}
+
+.dataTables_filter {
+    margin-bottom: 30px !important;
+    margin-top: 20px !important;
+    font-size: 14px !important;
+}
+
+.dataTables_filter input {
+    padding: 10px 15px !important;
+    margin-left: 10px !important;
+    outline: none;
+}
+
+.dataTables_info,
+.dataTables_paginate {
+    margin: 10px 0px !important;
+    font-size: 14px !important;
+    color: #fff !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled,
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled:hover,
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled:active {
+    cursor: default;
+    color: #FFE !important;
+    border: 1px solid transparent;
+    background: transparent;
+    box-shadow: none;
+    margin: 0px 5px !important;
+}
+
+/* datatables - input searches etc styling */
+div.dt-container .dt-input {
+    border: 1px solid #fff !important;
+    border-radius: 3px;
+    padding: 5px;
+    background-color:  #4B3FA0 !important;
+    font-size:14px !important;
+    color: #fff !important;
+    outline: none !important;
+}
+.dt-info{
+    font-size:14px !important;
+    color: #212529 !important;
+    margin-left:10px !important
+}
+.dt-paging > nav {
+    background-color: #4B3FA0 !important;
+    cursor: pointer !important;
+    padding: 3px 10px !important;
+    border-radius: 20px !important; 
+}
+
+
+.dt-paging .dt-paging-button {
+    font-size: 14px !important;
+    color: #fff !important;
+    background: #4B3FA0 !important;
+    border: none !important;
+    border-radius: 50% !important;   
+    padding: 6px 12px !important;    
+    margin: 2px !important;
+    transition: all 0.3s ease;
+}
+
+/* Active button */
+.dt-paging .dt-paging-button.current {
+    background-color: #6a5acd !important;
+    color: #212529 !important;
+    font-weight: bold !important;
+    border: none !important;
+}
+
+
+/* Hover effect */
+.dt-paging .dt-paging-button:hover:not(.current) {
+    background: #6a5acd !important; /* lighter purple */
+    color: #fff !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+    border: none !important;
+}
+
+.dt-paging .dt-paging-button.disabled {
+    cursor: not-allowed !important;
+    color: #ccc !important;
+    background: #4B3FA0 !important;
+    opacity: 0.6 !important;
+    border: none !important;
+}
+
+.dt-length > label{
+    font-size:14px !important;
+    padding-left:10px !important;
+    color:#212529 !important;
+}
+.dt-search > label{
+    font-size:14px !important;
+    padding-right:10px !important;
+    color:#212529 !important
+}
+.dt-layout-row{
+    margin-bottom:25px !important;
+}
+
+/* datatables icon style------------------------------------ */
+.editIcon {
+    color: #0d6efd !important;
+    cursor: pointer;
+    font-size:18px !important;
+}
+.deleteIcon {
+    color: #cc2a3a !important;
+    cursor: pointer;
+    font-size:18px !important
+}
+.fa-eye {
+    color: #f0600d; 
+    cursor: pointer;
+    font-size:18px !important
+}
+.fa-clone {
+    color: #4B3FA0; 
+    cursor: pointer;
+    font-size:18px !important
+}
+
+
+
+
+.chartCard{
+    box-shadow:0px 0px 5px #9c9c9c !important;
+}
+
+#cloneModal{
+    background-color:#4B3FA0 !important ;
+}
+
+#cloneTemplateModal{
+    background-color: #0000009c !important; 
+}

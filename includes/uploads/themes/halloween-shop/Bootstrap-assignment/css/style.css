@@ -1,0 +1,112 @@
+*{
+    margin:0px;
+    padding:0px;
+    list-style: none;
+    font-family: "Creepster", system-ui;
+
+}
+body{
+    background-color:black !important;
+}
+ul{
+    padding:0;
+    margin:0;
+}
+
+.creepster-regular {
+  font-family: "Creepster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+    cursor:pointer;
+}
+.mynav{
+    display:block;
+}
+/* .navbar-light .navbar-toggler {
+    color: #fff !important;
+    border-color: rgba(0, 0, 0, .1) !important;
+} */
+
+.menuIcon{
+    display:none;
+}
+
+.Textorange{
+    color:orangered !important;
+}
+
+.banner{
+    background-image:url("/images/banner.jpg") !important;
+    background-size:cover;
+    height:500px;
+    border-radius:20px !important
+}
+.bannerHeading{
+    font-size:80px;
+}
+.bannerPara{
+    font-size:18px;
+}
+
+.backOrange{
+    background-color: orangered !important;
+    
+}
+
+.font{
+    font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+}
+
+.headingUnderline{
+    width:100px !important;
+}
+
+.fontSize{
+    font-size: 13px !important;
+}
+
+#banner2{
+        background-image:url("/images/banner2.jpg") !important;
+
+}
+
+.testimonialBackground{
+
+    background-image:url("/images/test.jpg") !important;
+    background-size:cover;
+    min-height:700px;
+}
+
+.avatar{
+    width:80px;
+    height:80px;
+}
+.footerMenu>ul>li:hover{
+    color:orangered !important;
+}
+
+.candyPacksBanner{
+    background-image:url("/images/test2.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat;
+    min-height:700px;
+}
+
+
+.candyPacks{
+    border-radius:20px !important;
+    width:100% !important;
+    /* height:500px !important; */
+    margin:auto;
+   
+
+   
+}
+
+/* .mycard{
+    width:30%;
+} */

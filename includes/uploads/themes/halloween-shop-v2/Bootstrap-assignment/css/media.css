@@ -1,0 +1,79 @@
+@media only screen and (min-width:230px) and (max-width:575px){
+     .bannerHeading{
+    font-size:40px;
+}
+.bannerPara{
+    font-size:13px;
+}
+.mycard{
+    width:70%;
+}
+.mynav{
+    display:none;
+}
+.menuIcon{
+    display:block;
+}
+
+}
+@media (min-width: 576px) { 
+    .bannerHeading{
+    font-size:60px;
+}
+.bannerPara{
+    font-size:15px;
+}
+.mycard{
+    width:70%;
+}
+    
+ }
+
+
+@media (min-width: 768px) { 
+    .bannerHeading{
+    font-size:70px;
+}
+.mycard{
+    width:50%;
+}
+
+    
+ }
+
+
+@media (min-width: 992px) { 
+    .bannerHeading{
+    font-size:70px;
+}
+.mycard{
+    width:30%;
+}
+
+    
+ }
+
+
+@media (min-width: 1200px) { 
+    .bannerHeading{
+    font-size:80px;
+}
+.mycard{
+    width:30%;
+}
+    
+ }
+
+
+@media (min-width: 1400px) { 
+    .bannerHeading{
+    font-size:80px;
+}
+
+.banner{
+    text-align: left;
+}
+.mycard{
+    width:30%;
+}
+}

@@ -1,0 +1,122 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif !important;
+}
+nav, footer{
+    background-color: #4B3FA0 !important; 
+}
+nav a{
+  font-size: 15px !important ;
+  color: #fff !important ;
+}
+ul li{
+    cursor:pointer !important;
+    list-style: none !important;
+}
+footer{
+    color:#fff !important ;
+}
+button{
+    background-color:#4B3FA0 !important ;
+    color:#fff !important; 
+}
+
+label.error{
+  color: #fff !important;
+  font-size: 0.9em !important;
+}
+
+/* navbar toggler in mobile menu */
+.navbar-toggler{
+    border:none !important;
+    outline:none !important;
+}
+
+.navbar-toggler-icon {
+    background-color:#fff !important;
+    /* padding:10px !important; */
+    background-size: 70% !important;
+    border-radius: 50% !important;
+}
+
+.nav-link{
+    font-size:16px !important ;
+    border-radius:5px !important ;
+}
+.nav-link:hover{
+    background-color: #fff !important ;
+    color:#4B3FA0 !important ; 
+    transition:0.5s ;
+    transform:scale(1.1);
+}
+
+#navbarMenu {
+    margin-top: 10px !important;
+}
+
+/* banner */
+.banner{
+    background: url("../images/bannerBack.png");
+}
+.tempbanner{
+    background: url("../images/bannerBg.png");
+}
+.banner, .tempbanner{
+    background-size: cover ;
+    /* background-position: center; */
+    background-position: 30% 60%;
+    min-height: 600px;
+}
+
+.bannerHeading{
+    font-size:40px !important;
+}
+
+.expTemplatesBtn{
+    background-color:#4B3FA0 !important;
+}
+
+.expTemplatesBtn:hover{
+    background-color:#fff !important ;
+    color:#4B3FA0 !important;
+    box-shadow: 0px 0px 3px #b6b5b5;
+}
+/* Custom Background */
+.customBg {
+  background: linear-gradient(180deg, #e2e2f8, #faf5f5); 
+  position: relative;
+}
+
+/* template card */
+.template-card {
+  cursor: pointer;
+  position: relative;
+}
+
+.template-card img {
+  transition: transform 0.3s ease;
+}
+
+.template-card:hover img {
+  transform: scale(1.05); /* zoom on hover */
+}
+
+.overlay {
+  position: absolute;
+  inset: 0; /* full cover */
+  background: #000000da ;
+  opacity: 0;
+  display: flex;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+.template-card:hover .overlay {
+  opacity: 1; 
+}
+
+.template-card img {
+  width: 100%;
+  height: 450px; 
+  object-fit: cover; 
+  border-radius: 12px; 
+}

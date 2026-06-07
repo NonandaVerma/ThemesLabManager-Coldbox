@@ -1,0 +1,562 @@
+*{
+    margin:0px;
+    padding: 0px;
+    list-style: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.banner{
+    width:100%;
+    height:730px;
+    background-image:url("../images/banner.jpg");
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Header --------------------------------------*/
+
+header{
+    width:100%;
+    padding:10px 0px;
+    background-color:rgba(2, 2, 2, 0.096);
+    backdrop-filter: blur(10px);
+    color:white;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+header>img{
+    margin:10px;
+}
+
+header>nav{
+    width:80%;
+    display:flex;
+    justify-content: space-between;
+    gap:30px;
+    text-transform: uppercase;
+    font-size:15px;
+    cursor:pointer;
+    
+}
+
+header nav ul>li:hover{
+    transition:1s;
+    text-decoration: underline;
+}
+
+header>nav aside{
+     margin:10px;
+}
+
+header>nav>aside>ul{
+    display:flex;
+    gap:20px;
+}
+
+.navLeft{
+    font-weight: 500;
+    padding:15px;
+}
+
+.navRight{
+    padding:15px;
+}
+
+.mobileMenu{
+    padding:15px;
+    display:none;
+}
+/* Banner Content */
+.bannerContent{
+   max-width:1300px;
+   margin:20px auto;
+   display:flex;
+
+}
+.bannerContentLeft{
+  width:50%;
+  text-align: left;
+  color:white;
+  margin:100px 50px;
+}
+
+.bannerContentLeft>h1{
+    font-size:66px;
+    font-weight: 520;
+    padding:20px;
+
+}
+.bannerContentLeft>h4{
+    font-size:26px;
+    font-weight: 300;
+    padding:20px;
+
+}
+
+.ShopBtnBanner, .FindBtnBanner{
+    background-color:white;
+    border:none;
+    outline:none;
+    text-transform: uppercase;
+    padding:15px 20px;
+    font-weight:550;
+    margin:20px;
+    
+}
+
+.ShopBtnBanner:hover{
+    transition:0.7s;
+    background-color:black;
+    color:white;
+    cursor:pointer;
+}
+
+.FindBtnBanner{
+    background-color: inherit;
+    border:1px solid white;
+    color:white;
+  
+}
+
+.FindBtnBanner:hover{
+    transition:0.8s;
+    cursor:pointer;
+    background-color:white;
+    color:black;
+}
+
+/* Feature section */
+
+.features{
+    width:100%;
+    padding:30px 0px;
+}
+.feature-inner{
+    max-width: 1200px;
+    margin:auto;
+    padding:30px;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items:center;
+    gap:20px;
+}
+
+.feature-inner>img{
+    width:115px;
+    height:26px;
+    padding:10px;
+}
+
+/* Feature card---------------------- */
+
+.ftCard{
+    width:100%;
+    padding:20px 0px;
+    margin:20px 0px;
+}
+
+.ftCardInner{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.Card{
+    width:30%;
+    min-height: 480px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding:10px;
+    color:white;
+    position:relative;
+    margin:5px;
+}
+
+.Card:hover{
+    transition:0.3s;
+    cursor: pointer;
+    transform: scale(0.95);
+}
+
+.Card>.card-cont{
+    width:100%;
+    position:absolute;
+    bottom:0;
+    left:0;
+
+}
+
+.Card>.card-cont>h3{
+    font-size:26px;
+    font-weight:500px;
+    line-height: 40px;
+    padding:10px 20px;
+}
+
+.Card>.card-cont>p{
+    font-size:15px;
+    line-height: 30px;
+    padding:10px 20px;
+   
+}
+.shopBtnCard{
+    background-color:white;
+    border:none;
+    outline:none;
+    text-transform: uppercase;
+    padding:15px 20px;
+    font-weight:550;
+    margin:20px;
+   
+}
+
+.shopBtnCard:hover{
+    transition:0.6s;
+    background-color:black;
+    color:white;
+    cursor:pointer;
+}
+
+#card1{
+    background-image:url("../images/c1.jpg");
+    background-position-x: -90px;
+}
+
+#card2{
+    background-image:url("../images/c2.jpg");
+    background-position-x: 0px;
+}
+
+#card3{
+    background-image:url("../images/c3.jpg");
+    background-position-x: -90px;
+}
+
+/* Featured Product section---------------- */
+.featureProduct{
+    width:100%;
+    background-color:#F5F7F9;
+    padding:50px 0px;
+}
+
+.ftProductInner{
+    max-width:1300px;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:50px 0px;
+}
+
+.ftProductInner>h2{
+    text-align: center;
+    font-size:40px;
+    padding:15px;
+}
+
+.blueLine{
+    padding:1px 80px; 
+    background-color: #0075BE;
+}
+
+.productCardsSection{
+    width:95%;
+    margin:auto;
+    margin:30px 0px;
+    padding:20px 0px;
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap:10px;
+}
+
+.product-card{
+    width:18%;
+    margin:10px 5px;
+
+}
+
+.product-card>img{
+    width:100%;
+    height:200px;
+}
+
+.product-card>h6{
+    padding:10px 0px;
+    font-size:15px;
+}
+
+.product-card p{
+    font-size:13px;
+    color:#333333;
+    padding:5px 0px;
+}
+
+.product-card p>span{
+    color:#333333;
+    text-decoration: line-through;
+}
+
+.product-card>div>ul{
+    display:flex;
+    gap:10px;
+    padding:10px 0px;
+}
+
+.product-card>div>ul>li{
+    padding:10px;
+    border-radius:50%;
+}
+
+/* SpecialEdition -----------------------------*/
+.specialEdition{
+    width:100%;
+    
+}
+
+.specialEdition-inner{
+    max-width:1350px;
+    height:500px;
+    margin:auto;
+    background-image:url("../images/spEdition.jpg");
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: 30px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display:flex;
+    justify-content: space-between;
+}
+
+.spEditionleft{
+    width:50%;
+    margin:80px 50px;
+    color:white;
+}
+
+.spEditionleft>h5{
+    font-size:20px;
+    padding:10px 20px;
+    font-weight:400;
+}
+
+.spEditionleft>h3{
+    font-size:42px;
+    padding:20px;
+}
+
+.spEditionleft>p{
+    font-size:16px;
+    line-height:30px;
+    padding:10px 20px;
+}
+
+
+.services{
+    width:100%;
+    padding:20px 0px;
+    background-color:white;
+}
+
+.servicesInner{
+    max-width:1250px;
+    margin:50px auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap:10px;
+
+}
+
+.serviceCard{
+    width:22%;
+    margin:10px;
+    color:black;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.serviceCard>h6{
+    font-size:18px;
+    padding-top:10px;
+
+}
+
+.serviceCard>img{
+    padding:20px;
+    width:50px;
+    height:50px;
+}
+
+.serviceCard>p{
+    font-size:14px;
+    line-height: 25px;
+    padding:10px;
+    color:#333333;
+    
+}
+
+/* Sale tagline------------------------------- */
+.saletagline{
+    width:100%;
+    margin:20px 0px;
+    padding:20px 0px;
+    border-top:1px solid #cacaca;
+    border-bottom:1px solid #cacaca;
+}
+
+.saletagInner{
+    max-width:1200px;
+    margin:auto;
+    color:black;
+    padding:30px; 
+    font-size:26px;
+}
+
+.saletagInner:hover{
+    transition:0.5s;
+    color:#0075BE;
+    cursor:pointer;
+}
+
+/* Footer section -----------------------------------*/
+
+.footer-section{
+    width:100%;
+    margin:80px 0px;
+}
+
+footer{
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+}
+footer .footer-logo{
+    width:35%;
+}
+
+footer .footer-logo>img{
+    width:100px;
+    height:35px;
+    padding:20px 0px;
+}
+
+footer .footer-logo>h6{
+    font-size:22px;
+    padding:20px 0px;
+    font-weight:500;
+}
+
+footer .footerMenu{
+ width:15%;
+}
+
+footer .footerMenu>h5{
+    font-size:22px;
+    padding:20px 10px;
+    font-weight:500;
+}
+
+footer .footerMenu>ul>li{
+    padding:5px 10px;
+    color:#333333;
+    font-size:14px;
+
+
+}
+
+footer .footerMenu>ul>li:hover{
+    cursor:pointer;
+    transition:0.5s;
+    color:#0075BE;
+}
+
+footer .footerSub{
+    width:25%;
+}
+footer .footerSub>h5{
+    font-size:22px;
+    padding:20px 10px;
+    font-weight:500;
+}
+
+.footerSub>input{
+    width:83%;
+    margin-left:15px;
+    padding:10px ;
+    border:solid 1px #adadad;
+    outline:none;
+}
+
+.footerSub>input::placeholder{
+    color:#333333
+}
+
+.footerSub>button{
+    background-color: #0075BE;
+    color:white;
+    border:none;
+    outline:none;
+    padding:10px 15px;
+    margin:30px 15px;
+    cursor:pointer;
+}
+
+/* copyright---------------------------------------- */
+.copyright{
+    width:100%;
+    padding:20px 0px;
+    border-top:solid 1px #cacaca;
+}
+
+.copyrightInner{
+    max-width:1200px;
+    margin:auto;
+    padding:20px 0px;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+}
+
+.copyrightLeft{
+ 
+    color:#575656;
+    font-size:15px;
+    margin:10px 20px;
+}
+.copyrightRight{
+
+    margin:10px 20px;
+}
+.copyrightRight>ul{
+    display:flex;
+    justify-content: space-between;
+    gap:25px;
+    font-size:20px;
+    color:#333333;
+}
+
+.copyrightRight>ul>li:hover{
+    cursor:pointer;
+    color:#0075BE;
+}
+
+
+

@@ -1,0 +1,8 @@
+{
+    "name":"ThemesLabManager",
+    "web":{
+        "rewrites":{
+            "enable":"true"
+        }
+    }
+}
